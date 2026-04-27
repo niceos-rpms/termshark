@@ -1,0 +1,108 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:gcla:termshark:*:*:*:*:*:*:*:*",
+      "reason": "github gcla/termshark"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:termshark:termshark:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "git",
+      "go",
+      "libpcap-devel",
+      "wireshark-devel"
+    ],
+    "Requires": [
+      "libpcap",
+      "wireshark"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/termshark@2.4.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f91ad56a3f809b4c91a6fa41de39d31095f3a4e04d2fdd8c63dd59cd195dedfb",
+  "metadata_format": 2,
+  "package_dir": "termshark",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/termshark.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v2.4.0.tar.gz",
+        "gost12": "58fffb02995f8a51e239e6a04467fcd8cfa37fa5bfb3423aa72b6fdcd8497e7b",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v2.4.0.tar.gz",
+        "remote_url": "https://github.com/gcla/termshark/archive/refs/tags/v2.4.0.tar.gz",
+        "sha256": "949c71866fcd2f9ed71a754ea9e3d1bdc23dee85969dcdc78180f1d18ca8b087",
+        "size": 427503,
+        "token": "https://github.com/gcla/termshark/archive/refs/tags/v2.4.0.tar.gz",
+        "wanted": "v2.4.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.4.0-1",
+    "gost12": "5ab745467914ceedc71744b9d9e3a4a5cec8c0bfe7655277c372dee634947451",
+    "license": "MIT",
+    "name_tag": "termshark",
+    "preprocessed_sha256": "eb01fc3e2f0d065f3a5a350123a445db0a3d117bb8258d839f50b8ebbac61b49",
+    "release": "1",
+    "sha256": "49faf7c19af7c35ad9c51571a5c4d877b35ad6b4e23592cff373b1e3e823d3c1",
+    "summary": "Terminal UI for network packet analysis using Wireshark",
+    "url": "https://github.com/gcla/termshark",
+    "version": "2.4.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "gcla/termshark"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

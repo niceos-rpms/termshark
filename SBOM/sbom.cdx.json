@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/gcla/termshark"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "termshark",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "termshark"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "49faf7c19af7c35ad9c51571a5c4d877b35ad6b4e23592cff373b1e3e823d3c1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f91ad56a3f809b4c91a6fa41de39d31095f3a4e04d2fdd8c63dd59cd195dedfb"
+        }
+      ],
+      "purl": "pkg:rpm/termshark@2.4.0-1",
+      "type": "library",
+      "version": "2.4.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "949c71866fcd2f9ed71a754ea9e3d1bdc23dee85969dcdc78180f1d18ca8b087"
+        }
+      ],
+      "name": "v2.4.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/gcla/termshark/archive/refs/tags/v2.4.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v2.4.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/gcla/termshark"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "termshark",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "termshark"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "49faf7c19af7c35ad9c51571a5c4d877b35ad6b4e23592cff373b1e3e823d3c1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f91ad56a3f809b4c91a6fa41de39d31095f3a4e04d2fdd8c63dd59cd195dedfb"
+        }
+      ],
+      "purl": "pkg:rpm/termshark@2.4.0-1",
+      "type": "library",
+      "version": "2.4.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "termshark",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.4.0-1",
+        "old": "2.4.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "termshark",
+        "old": "termshark"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.4.0",
+        "old": "2.4.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "v2.4.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "49faf7c19af7c35ad9c51571a5c4d877b35ad6b4e23592cff373b1e3e823d3c1",
+      "exists_in_core": true,
+      "new_sha256": "49faf7c19af7c35ad9c51571a5c4d877b35ad6b4e23592cff373b1e3e823d3c1",
+      "old_lock_sha256": "49faf7c19af7c35ad9c51571a5c4d877b35ad6b4e23592cff373b1e3e823d3c1"
+    },
+    "spec_file": "termshark.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "termshark",
+  "run_id": "20260427T175349Z"
+}
